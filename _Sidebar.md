@@ -1,6 +1,6 @@
 # Navigation
 
-* Home
+* [Home](https://github.com/sfuphantom/mech/wiki)
 * Solidworks Basics
    * Lesson 1
    * Lesson 2
