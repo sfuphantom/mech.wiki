@@ -1,0 +1,1 @@
+This is a placeholder for video Lesson 1. A text version will also be added here once it is done. 
