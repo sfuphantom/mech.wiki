@@ -1,0 +1,1 @@
+This is where a layout & further information for our mini Solidworks course will appear. This text is just a placeholder. 
