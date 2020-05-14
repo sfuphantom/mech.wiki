@@ -1,0 +1,1 @@
+Here is where practice exercises will be placed for SolidWorks basics. Currently a placeholder page.
